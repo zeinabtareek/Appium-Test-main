@@ -1,4 +1,4 @@
-# Appium Test · Android UI automation prototype
+# Appium QA Lab · Android UI testing prototype
 
 A Python and FastAPI experiment that wraps an **Appium** test runner for **Android**. It explores how a test can work across both native screens and an embedded WebView, and wait for an element to be ready before checking it.
 
